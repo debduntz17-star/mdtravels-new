@@ -1,1 +1,1 @@
-{"buildCommand":"sh build.sh","outputDirectory":".","installCommand":"","framework":null}
+{"buildCommand":"sh build.sh && sh nb.sh","outputDirectory":".","installCommand":"","framework":null}
