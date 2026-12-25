@@ -4,7 +4,7 @@ W=https://w.app/newbook
 curl -fsSL "https://$S/" -o live.html
 curl -fsSL "https://$S/logo.svg" -o logo.svg
 awk '/^<!-- Google tag - locked to/{skip=1;next} skip&&/^<\/script>$/{skip=0;next} !skip' live.html > live2.html && mv live2.html live.html
-sed -e "s#https://wazap.lt/w/qp9pev#__WA__#g" -e "s#$W#__WA__#g" -e "s#$S#__DOMAIN__#g" -e "s#S=[0-9]*;#S=__LIVE__;#" live.html > tpl.html
+sed -e "s#https://tapwachat.com/r/spsales?s=$S#__WA__#g" -e "s#https://wazap.lt/w/qp9pev#__WA__#g" -e "s#$W#__WA__#g" -e "s#$S#__DOMAIN__#g" -e "s#S=[0-9]*;#S=__LIVE__;#" live.html > tpl.html
 echo "7b57ee7b231c9f93054d362be1614f19fa90b0acd3d109784bded85622c8ee91  tpl.html" | sha256sum -c
 D=${VERCEL_PROJECT_PRODUCTION_URL}
 O=$W
